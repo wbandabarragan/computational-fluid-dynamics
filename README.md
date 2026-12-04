@@ -20,41 +20,46 @@ This course develops computational fluid dynamics as a current research topic in
 
 ## Syllabus:
 
-### UC.1 Fluid Properties and Fluid Statics
-- Fluid properties, the continuum hypothesis, the ideal gas law, viscosity, and the Reynolds number
-- Compressibility, the speed of sound, vapour pressure and cavitation, and surface tension
-- Fluid statics: pressure at a point, the hydrostatic distribution, pressure head, and the standard atmosphere
-- Manometry, hydrostatic forces on plane and curved surfaces, buoyancy, flotation, and stability
+### UC.1 Fluid properties and fluid statics (Lectures 1 to 5)
+- Fluid properties, continuum hypothesis, ideal gas law, viscosity, Reynolds number
+- Compressibility, speed of sound, vapour pressure, cavitation, surface tension
+- Fluid statics: pressure variation, measurement, standard atmosphere
+- Manometry, hydrostatic forces on plane and curved surfaces
+- Buoyancy, flotation and stability
 
-### UC.2 Kinematics, transport and numerical stability
-- Flow kinematics: Lagrangian and Eulerian descriptions, material derivative, streamlines and pathlines
-- Linear and nonlinear transport: wave steepening and shock formation in Burgers' equation
-- Diffusion, the CFL condition and numerical stability: numerical dissipation and dispersion
-- Finite-volume formulation: conservative fluxes, boundary conditions, and verification tests
+### UC.2 Fluid dynamics and kinematics (Lectures 6 to 8)
+- Bernoulli equation: derivation, restrictions, static and stagnation pressure
+- Applications: free jets, Pitot tubes, Venturi and orifice meters
+- Eulerian and Lagrangian descriptions, streamlines, pathlines and streaklines
+- Material derivative and the Reynolds transport theorem
 
-### UC.3 Differential analysis and viscous flow
-- Differential analysis: continuity and Navier–Stokes equations, stream function, and vorticity
-- Exact solutions and potential flow: Couette and Poiseuille flow, and elementary flow superposition
-- Advection and diffusion in two dimensions: the vorticity–streamfunction formulation
-- Pressure–velocity coupling: the pressure–Poisson equation and projection methods
+### UC.3 Governing equations and numerical foundations (Lectures 9 to 12)
+- Equilibrium and marching problems, characteristics, the 3 PDE types, well-posedness
+- Continuity, Euler and Navier-Stokes equations, equation of state
+- Discretisation: finite differences, stencils, truncation error, explicit and implicit schemes
+- Von Neumann stability analysis, CFL condition, consistency and convergence
 
-### UC.4 Incompressible solvers, similitude and validation
-- Two-dimensional incompressible solvers: lid-driven cavity and channel flow
-- Flow past a cylinder: vortex shedding, Strouhal number, and wake structure
-- Dimensional analysis, the Buckingham Pi theorem, similitude, and dimensionless groups
-- Verification and validation: grid convergence, benchmark data, and open-source flow solvers
+### UC.4 Advection, dissipation and 2D finite differences (Lectures 13 to 16)
+- Linear advection: FTCS, upwind and Lax schemes, CFL condition
+- Modified equation, numerical dissipation and dispersion
+- Burgers equation: steepening, shocks, conservation form, Rankine-Hugoniot
+- Finite differences in 2D: heat and advection equations, stability, splitting
 
-### UC.5 Internal and external flow, boundary layers and turbulence
-- Laminar and turbulent internal flow: velocity profiles, friction factors, and the Moody chart
-- Boundary layers: displacement and momentum thickness, transition, and flow separation
-- Drag and lift on immersed bodies: pressure and friction contributions, and aerofoil polars
-- Turbulence: the energy cascade, statistical description, and turbulence modelling in simulations
+### UC.5 Finite volumes, Euler equations and Riemann solvers (Lectures 17 to 23)
+- Cell averages and numerical fluxes, update in flux form, ghost cells
+- Second-order reconstruction, slope limiters, TVD schemes, Godunov's theorem
+- Multidimensional advection: split sweeps and corner transport upwind
+- Euler equations: eigenvalues, Riemann problem, shocks, contacts and rarefactions
+- Godunov's method, exact Riemann solver, Sod test
+- Approximate solvers: Rusanov, HLL, HLLC and Roe
+- Production codes: running simulations with PLUTO and analysing their output in python
 
-### UC.6 Compressible flow, instabilities and large-scale simulation
-- Compressible flow: speed of sound, Mach number, isentropic relations, and nozzle flow
-- Shocks and expansion waves: the Riemann problem and Godunov-type finite-volume schemes
-- High-resolution methods and hydrodynamic instabilities: Kelvin–Helmholtz, Rayleigh–Taylor, Richtmyer–Meshkov
-- Beyond grid-based serial solvers: parallel domain decomposition and mesh-free particle methods
+### UC.6 Incompressible flow and projection methods (Lectures 24 to 26)
+- Incompressible constraint, pressure as a Lagrange multiplier, low Mach number limit
+- Laplace and Poisson equations, Jacobi iteration, the pressure Poisson equation
+- Projection methods: Hodge decomposition, Chorin's fractional step, MAC staggered grid
+- Lid-driven cavity and channel flow, validation against benchmark data
+- OpenFOAM: case setup, icoFoam, meshing, and post-processing in python
 
 ## Full Course Syllabus and Programme:
 The full course syllabus can be found here:
